@@ -1,0 +1,11 @@
+{
+  "tripulantes": 4,
+  "dias": 365,
+  "agua_l": 3000,
+  "comida_kg": 1800,
+  "oxigenio_kg": 700,
+  "reciclagem_agua_pct": 90,
+  "estufa_kg_dia": 0.8,
+  "geracao_kwh_dia": 200,
+  "consumo_base_kwh_dia": 130
+}
